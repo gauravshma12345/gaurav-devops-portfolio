@@ -1,4 +1,4 @@
-import Image from "next/image";import ContactForm from "./ContactForm";import ThemeToggle from "./ThemeToggle";import {Github,Linkedin,MapPin,Mail,Server,Cloud,Box,GitBranch,Terminal as TerminalIcon,Wrench,ExternalLink} from "lucide-react";
+import Image from "next/image";import ContactForm from "./ContactForm";import ThemeToggle from "./ThemeToggle";import ParticleNetwork from "./ParticleNetwork";import {Github,Linkedin,MapPin,Mail,Server,Cloud,Box,GitBranch,Terminal as TerminalIcon,Wrench,ExternalLink} from "lucide-react";
 const modules=[
 ["Infrastructure & Cloud",Cloud,["AWS","EC2 / VPC / S3","Cloud Monitoring"],["RUNNING","RUNNING","LEARNING"]],
 ["Operating Systems",Server,["Linux (Ubuntu / RHEL)","System Administration","User & Permissions"],["HEALTHY","HEALTHY","HEALTHY"]],
@@ -17,15 +17,63 @@ export default function Home(){return <main>
 <header className="nav wrap"><a href="#home" className="brand"><b>›_</b> GAURAV@SHARMA:<i>~$</i></a><nav><a href="#about">~/ABOUT</a><a href="#skills">~/SKILLS</a><a href="#experience">~/EXPERIENCE</a><a href="#projects">~/PROJECTS</a><a href="#contact">~/CONTACT</a></nav><div className="navActions"><ThemeToggle/><a href="#contact" className="outline">[ HIRE_ME ]</a></div></header>
 
 <section id="home" className="hero wrap">
+<ParticleNetwork/>
+
+<div className="heroContent">
 <p className="availability">● AVAILABLE_FOR_DEVOPS_OPPORTUNITIES</p>
+
 <h1>Gaurav<br/>Sharma<span>.</span></h1>
+
 <h2>Architecting reliable systems. <em>Automating the chaos.</em></h2>
-<p className="intro">System Administrator on a DevOps journey — turning infrastructure into observable, reliable systems with Linux, cloud, containers, automation, and a lot of Bash.</p>
-<div className="buttons"><a href="#contact" className="primary">[ DEPLOY_CONTACT_MODULE ] ↗</a><a href="#experience" className="outline">$ CAT EXPERIENCE.LOG</a></div>
-<div className="socialrow"><a href="https://www.linkedin.com/in/gaurav-sharma-003645242/"><Linkedin/> LINKEDIN</a><a href="YOUR_GITHUB_URL"><Github/> GITHUB</a><span><MapPin/> INDIA</span></div>
-<div className="whoami"><Image src="/gaurav-profile.png" alt="Gaurav Sharma" width={82} height={82}/><div><small>WHOAMI</small><strong>Gaurav Sharma</strong><b>sys_admin@kbizsoft</b></div><span>ONLINE</span></div>
-<div className="terminalbar"><i></i><i></i><i></i><small>BASH — GAURAV@PROD-01 — 80×24</small></div>
-<div className="terminal"><p><b>$</b> systemctl status gaurav-sharma.service</p><p><b>●</b> gaurav-sharma.service — System Administrator</p><p>Loaded: loaded (/etc/systemd/system/gaurav.service; enabled)</p><p>Active: <b>active (running)</b> since Mar 20 2024; uptime &gt; 20 months</p><p>Role: System Administrator @ Kbizsoft Solutions Pvt. Ltd.</p><p className="stack">Stack: aws · linux · docker · bash · ci/cd · networking</p><br/><p><b>$</b> <span className="cursor">▋</span></p></div><div className="metrics"><div><small>UPTIME</small><strong>99.9%</strong></div><div><small>DEPLOYS</small><strong>500+</strong></div><div><small>COFFEE/DAY</small><strong>∞</strong></div></div>
+
+<p className="intro">
+System Administrator on a DevOps journey — turning infrastructure into observable, reliable systems with Linux, cloud, containers, automation, and a lot of Bash.
+</p>
+
+<div className="buttons">
+<a href="#contact" className="primary">[ DEPLOY_CONTACT_MODULE ] ↗</a>
+<a href="#experience" className="outline">$ CAT EXPERIENCE.LOG</a>
+</div>
+
+<div className="socialrow">
+<a href="https://www.linkedin.com/in/gaurav-sharma-003645242/"><Linkedin/> LINKEDIN</a>
+<a href="YOUR_GITHUB_URL"><Github/> GITHUB</a>
+<span><MapPin/> INDIA</span>
+</div>
+
+<div className="whoami">
+<Image src="/gaurav-profile.png" alt="Gaurav Sharma" width={82} height={82}/>
+<div>
+<small>WHOAMI</small>
+<strong>Gaurav Sharma</strong>
+<b>sys_admin@kbizsoft</b>
+</div>
+<span>ONLINE</span>
+</div>
+
+<div className="terminalbar">
+<i></i><i></i><i></i>
+<small>BASH — GAURAV@PROD-01 — 80×24</small>
+</div>
+
+<div className="terminal">
+<p><b>$</b> systemctl status gaurav-sharma.service</p>
+<p><b>●</b> gaurav-sharma.service — System Administrator</p>
+<p>Loaded: loaded (/etc/systemd/system/gaurav.service; enabled)</p>
+<p>Active: <b>active (running)</b> since Mar 20 2024; uptime &gt; 20 months</p>
+<p>Role: System Administrator @ Kbizsoft Solutions Pvt. Ltd.</p>
+<p className="stack">Stack: aws · linux · docker · bash · ci/cd · networking</p>
+<br/>
+<p><b>$</b> <span className="cursor">▋</span></p>
+</div>
+
+<div className="metrics">
+<div><small>UPTIME</small><strong>99.9%</strong></div>
+<div><small>DEPLOYS</small><strong>500+</strong></div>
+<div><small>COFFEE/DAY</small><strong>∞</strong></div>
+</div>
+
+</div>
 </section>
 
 <section id="about" className="section wrap"><div className="sectionTitle"><small>01 //</small><h3>About.log</h3></div><p className="command">$ CAT /HOME/GAURAV/ABOUT.TXT</p>

@@ -212,3 +212,71 @@ html.light-theme .themeToggle:hover{
     height:36px;
   }
 }
+
+/* =========================
+   INTERACTIVE PARTICLE NETWORK
+   ========================= */
+
+.hero{
+  position:relative;
+  overflow:hidden;
+}
+
+.particleNetwork{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  z-index:0;
+  pointer-events:auto;
+}
+
+.heroContent{
+  position:relative;
+  z-index:2;
+  pointer-events:none;
+}
+
+.heroContent a,
+.heroContent button,
+.heroContent input,
+.heroContent textarea{
+  pointer-events:auto;
+}
+
+/* subtle glow behind network */
+.hero::before{
+  content:"";
+  position:absolute;
+  width:520px;
+  height:520px;
+  right:-120px;
+  top:100px;
+  background:radial-gradient(
+    circle,
+    rgba(31,213,154,.07),
+    transparent 68%
+  );
+  pointer-events:none;
+  z-index:0;
+}
+
+html.light-theme .hero::before{
+  background:radial-gradient(
+    circle,
+    rgba(21,149,108,.08),
+    transparent 68%
+  );
+}
+
+@media(max-width:760px){
+  .particleNetwork{
+    opacity:.65;
+  }
+
+  .hero::before{
+    width:350px;
+    height:350px;
+    right:-150px;
+  }
+}
