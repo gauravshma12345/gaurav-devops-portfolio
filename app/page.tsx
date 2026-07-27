@@ -1,4 +1,4 @@
-import Image from "next/image";import ContactForm from "./ContactForm";import {Github,Linkedin,MapPin,Mail,Server,Cloud,Box,GitBranch,Terminal as TerminalIcon,Wrench,ExternalLink} from "lucide-react";
+import Image from "next/image";import ContactForm from "./ContactForm";import ThemeToggle from "./ThemeToggle";import {Github,Linkedin,MapPin,Mail,Server,Cloud,Box,GitBranch,Terminal as TerminalIcon,Wrench,ExternalLink} from "lucide-react";
 const modules=[
 ["Infrastructure & Cloud",Cloud,["AWS","EC2 / VPC / S3","Cloud Monitoring"],["RUNNING","RUNNING","LEARNING"]],
 ["Operating Systems",Server,["Linux (Ubuntu / RHEL)","System Administration","User & Permissions"],["HEALTHY","HEALTHY","HEALTHY"]],
@@ -14,7 +14,7 @@ const projects=[
 ["HIPAA_SECURITY_DEMO","Practical infrastructure security demo with audit logging, backup, MFA and encryption concepts.","Auditd • Security • Linux"]
 ];
 export default function Home(){return <main>
-<header className="nav wrap"><a href="#home" className="brand"><b>›_</b> GAURAV@SHARMA:<i>~$</i></a><nav><a href="#about">~/ABOUT</a><a href="#skills">~/SKILLS</a><a href="#experience">~/EXPERIENCE</a><a href="#projects">~/PROJECTS</a><a href="#contact">~/CONTACT</a></nav><a href="#contact" className="outline">[ HIRE_ME ]</a></header>
+<header className="nav wrap"><a href="#home" className="brand"><b>›_</b> GAURAV@SHARMA:<i>~$</i></a><nav><a href="#about">~/ABOUT</a><a href="#skills">~/SKILLS</a><a href="#experience">~/EXPERIENCE</a><a href="#projects">~/PROJECTS</a><a href="#contact">~/CONTACT</a></nav><div className="navActions"><ThemeToggle/><a href="#contact" className="outline">[ HIRE_ME ]</a></div></header>
 
 <section id="home" className="hero wrap">
 <p className="availability">● AVAILABLE_FOR_DEVOPS_OPPORTUNITIES</p>
